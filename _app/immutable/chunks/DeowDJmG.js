@@ -1,0 +1,1 @@
+import"./36MO5fW-.js";var e=`cbti_result_`;function t(t){let n=Date.now().toString(36)+Math.random().toString(36).slice(2,6);return localStorage.setItem(e+n,JSON.stringify(t)),n}function n(t){let n=localStorage.getItem(e+t);if(!n)return null;try{return JSON.parse(n)}catch{return null}}function r(t){t&&localStorage.removeItem(e+t)}export{n,t as r,r as t};
